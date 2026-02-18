@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @Gladiators-fury
+- 👋 Hi, I’m @debkamalghosh
 - 👀 I’m interested in working on DSA
 - 🌱 I’m currently learning Python 
-- 💞️ I’m looking to collaborate on nothing as of now...
-- 📫 How to reach me my email
+- 💞️ I’m looking to do deep learning projects.
+- 📫 email: debkamal4095@gmail.com
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: i like anime !!
 
