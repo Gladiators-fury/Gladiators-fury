@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @debkamalghosh
-- 👀 I’m interested in working on DSA
-- 🌱 I’m currently learning Python 
+- 🌱 I’m currently learning Python and machine learning 
 - 💞️ I’m looking to do deep learning projects.
 - 📫 email: debkamal4095@gmail.com
 - 😄 Pronouns: he/him
